@@ -9,10 +9,8 @@ body {
    body {
   margin: 0;
   min-height: 100vh;
-  position: relative;
-}
+  position: relative;}
 
-/* Background container that replaces background-attachment: fixed */
 body::before {
   content: "";
   position: fixed;
@@ -23,21 +21,17 @@ body::before {
   z-index: -1;
   pointer-events: none;
 
-  /* Default (Mobile) Background */
   background-image: 
     linear-gradient(
       to right, 
       rgba(255, 255, 255, 1) 0%,
       rgba(255, 255, 255, 0.7) 40%,
-      rgba(255, 255, 255, 0) 100%
-    ),
+      rgba(255, 255, 255, 0) 100%),
     url("seagull_flying.png");
   background-position: center;
   background-repeat: no-repeat;
-  background-size: cover;
-}
+  background-size: cover;}}
 
-/* Tablet & Desktop Override */
 @media (min-width: 768px) {
   body::before {
     background-image: 
@@ -46,11 +40,8 @@ body::before {
         rgba(255, 255, 255, 1) 0%,
         rgba(255, 255, 255, 0.7) 2%,
         rgba(255, 255, 255, 0) 30%,
-        rgba(255, 255, 255, 0) 100%
-      ),
-      url("seagull_hatspng.png");
-  }
-}
+        rgba(255, 255, 255, 0) 100%),
+      url("seagull_hatspng.png");}}
 
 body {
     font-family: Helvetica, sans-serif;
