@@ -38,9 +38,14 @@ a {
     height: 50px;
     display: block;
     margin-bottom: -25px; margin-top: 20px;}
+
     .instructions-bold {
         font-size: 1.25rem; font-weight: 600;
         color: #8c6986;}
+    @media (min-width: 768px) {
+    .instructions-bold {
+        font-size: 1.8rem;}}
+     
     ul.ingredients { 
         line-height: 1.7;
         padding-left: 30px;}

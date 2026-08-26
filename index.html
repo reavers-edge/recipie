@@ -6,28 +6,52 @@
     <title>My Recipe Index</title>
 <style>
 body {
-   background-image: 
+   body {
+  margin: 0;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Background container that replaces background-attachment: fixed */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  pointer-events: none;
+
+  /* Default (Mobile) Background */
+  background-image: 
     linear-gradient(
       to right, 
-      rgba(255, 255, 255, 1) 0%,     /* 100% Solid White */
-      rgba(255, 255, 255, 0.7)40%,   /* Soft White Fade */
-      rgba(255, 255, 255, 0) 100%    /* Totally Clear (Reveals Image) */
+      rgba(255, 255, 255, 1) 0%,
+      rgba(255, 255, 255, 0.7) 40%,
+      rgba(255, 255, 255, 0) 100%
     ),
     url("seagull_flying.png");
-    background-attachment: fixed; background-position: center;
-    background-repeat: no-repeat; background-size: cover;
-    margin: 0;}
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* Tablet & Desktop Override */
 @media (min-width: 768px) {
-body {
+  body::before {
     background-image: 
-        linear-gradient(
-      to right, 
-      rgba(255, 255, 255, 1) 0%,     /* 100% Solid White */
-      rgba(255, 255, 255, 0.7)2%,
-      rgba(255, 255, 255, 0) 30%,   /* Soft White Fade */
-      rgba(255, 255, 255, 0) 100%    /* Totally Clear (Reveals Image) */
-    ),
-    url("seagull_hatspng.png");}}
+      linear-gradient(
+        to right, 
+        rgba(255, 255, 255, 1) 0%,
+        rgba(255, 255, 255, 0.7) 2%,
+        rgba(255, 255, 255, 0) 30%,
+        rgba(255, 255, 255, 0) 100%
+      ),
+      url("seagull_hatspng.png");
+  }
+}
+
 body {
     font-family: Helvetica, sans-serif;
     font-size: 18px; font-weight: 600;
@@ -196,6 +220,7 @@ ul.horizontal-list li a::first-letter {
         <div class="box"><li><a href="recipes/orange_chicken_traybake.html">Orange Chicken Traybake</a></li></div>
         <div class="box"> <li><a href="recipes/honey_chilli_chicken.html">Honey Chilli Chicken</a></li></div>
         <div class="box"><li><a href="recipes/honey_sesame_chicken.html">Honey Sesame Chicken</a></li></div>
+        <div class="box"><li><a href="recipes/egg_frozen_veg_rice.html">Fried egg and frozen veg rice</a></li></div>
         <li><a href="recipes/chicken_bites_sweet_sour_sauce.html">Chicken Bites with Sweet and Sour Sauce</a></li>
         <li><a href="recipes/chicken_chilli.html">Chicken Chilli</a></li>
         <li><a href="recipes/thai_green_chicken.html">Thai Green Chicken</a></li>
