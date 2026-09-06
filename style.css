@@ -68,3 +68,7 @@ a {
     .instructions {
         margin-top: -15px;
         flex: 2 1 300px;}
+
+i {
+  color: #c18fb8;
+}
